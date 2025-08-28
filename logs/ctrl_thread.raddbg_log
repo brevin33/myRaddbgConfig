@@ -1,0 +1,2072 @@
+user2ctrl_msg:{kind:"Launch"}
+user2ctrl_msg:{kind:"Run"}
+ctrl_thread__run:
+{
+  sp_check_value := 0x0
+  get_next_event:
+  {
+    dmn_ctrl_run:
+    {
+      single_step_thread:         [0x0]
+      ignore_previous_exception:  1
+      run_entities_are_unfrozen:  0
+      run_entities_are_processes: 0
+      run_entity_count:           0
+      run_entities:
+      {
+      }
+      trap_count:                 0
+      traps:
+      {
+      }
+    }
+    using DBG_CONTINUE
+    dmn_event:
+    {
+      kind:           CreateProcess
+      exception_kind: Null
+      process:        [322122547231]
+      thread:         [0]
+      module:         [0]
+      arch:           x64
+      address:        0x0
+      string:         ""
+      ip_vaddr:       0x0
+    }
+  }
+
+  step_rule: create_process -> resolve traps
+  new_traps:
+  {
+  }
+
+  stop_cause: 0
+  get_next_event:
+  {
+    dmn_event:
+    {
+      kind:           CreateThread
+      exception_kind: Null
+      process:        [322122547231]
+      thread:         [322122547205]
+      module:         [0]
+      arch:           x64
+      address:        0x0
+      string:         ""
+      ip_vaddr:       0x0
+    }
+  }
+
+  stop_cause: 0
+  get_next_event:
+  {
+    dmn_event:
+    {
+      kind:           LoadModule
+      exception_kind: Null
+      process:        [322122547231]
+      thread:         [0]
+      module:         [373662154784]
+      arch:           x64
+      address:        0x7ff64f960000
+      string:         "C:\Users\brevi\dev\Span\out\Debug\tests\span_test_scratch.exe"
+      ip_vaddr:       0x0
+    }
+    open_debug_info: {"C:/Users/brevi/dev/Span/out/Debug/tests/span_test_scratch.pdb", 0x3c33623d986f}
+  }
+
+  step_rule: load_module -> resolve traps
+  new_traps:
+  {
+  }
+
+  stop_cause: 0
+  get_next_event:
+  {
+    dmn_ctrl_run:
+    {
+      single_step_thread:         [0x0]
+      ignore_previous_exception:  1
+      run_entities_are_unfrozen:  0
+      run_entities_are_processes: 0
+      run_entity_count:           0
+      run_entities:
+      {
+      }
+      trap_count:                 0
+      traps:
+      {
+      }
+    }
+    using DBG_CONTINUE
+    dmn_event:
+    {
+      kind:           LoadModule
+      exception_kind: Null
+      process:        [322122547231]
+      thread:         [0]
+      module:         [330712481814]
+      arch:           x64
+      address:        0x7ff8b0ea0000
+      string:         "C:\Windows\System32\ntdll.dll"
+      ip_vaddr:       0x0
+    }
+  }
+
+  step_rule: load_module -> resolve traps
+  new_traps:
+  {
+  }
+
+  stop_cause: 0
+  get_next_event:
+  {
+    dmn_ctrl_run:
+    {
+      single_step_thread:         [0x0]
+      ignore_previous_exception:  1
+      run_entities_are_unfrozen:  0
+      run_entities_are_processes: 0
+      run_entity_count:           0
+      run_entities:
+      {
+      }
+      trap_count:                 0
+      traps:
+      {
+      }
+    }
+    using DBG_CONTINUE
+    dmn_event:
+    {
+      kind:           LoadModule
+      exception_kind: Null
+      process:        [322122547231]
+      thread:         [0]
+      module:         [322122547204]
+      arch:           x64
+      address:        0x7ff8af7e0000
+      string:         "C:\Windows\System32\kernel32.dll"
+      ip_vaddr:       0x0
+    }
+  }
+
+  step_rule: load_module -> resolve traps
+  new_traps:
+  {
+  }
+
+  stop_cause: 0
+  get_next_event:
+  {
+    dmn_ctrl_run:
+    {
+      single_step_thread:         [0x0]
+      ignore_previous_exception:  1
+      run_entities_are_unfrozen:  0
+      run_entities_are_processes: 0
+      run_entity_count:           0
+      run_entities:
+      {
+      }
+      trap_count:                 0
+      traps:
+      {
+      }
+    }
+    using DBG_CONTINUE
+    dmn_event:
+    {
+      kind:           LoadModule
+      exception_kind: Null
+      process:        [322122547231]
+      thread:         [0]
+      module:         [347892351006]
+      arch:           x64
+      address:        0x7ff8ae340000
+      string:         "C:\Windows\System32\KernelBase.dll"
+      ip_vaddr:       0x0
+    }
+  }
+
+  step_rule: load_module -> resolve traps
+  new_traps:
+  {
+  }
+
+  stop_cause: 0
+  get_next_event:
+  {
+    dmn_ctrl_run:
+    {
+      single_step_thread:         [0x0]
+      ignore_previous_exception:  1
+      run_entities_are_unfrozen:  0
+      run_entities_are_processes: 0
+      run_entity_count:           0
+      run_entities:
+      {
+      }
+      trap_count:                 0
+      traps:
+      {
+      }
+    }
+    using DBG_CONTINUE
+    using DBG_CONTINUE
+    using DBG_CONTINUE
+    dmn_event:
+    {
+      kind:           CreateThread
+      exception_kind: Null
+      process:        [322122547231]
+      thread:         [330712481800]
+      module:         [0]
+      arch:           x64
+      address:        0x0
+      string:         ""
+      ip_vaddr:       0x0
+    }
+  }
+
+  stop_cause: 0
+  get_next_event:
+  {
+    dmn_ctrl_run:
+    {
+      single_step_thread:         [0x0]
+      ignore_previous_exception:  1
+      run_entities_are_unfrozen:  0
+      run_entities_are_processes: 0
+      run_entity_count:           0
+      run_entities:
+      {
+      }
+      trap_count:                 0
+      traps:
+      {
+      }
+    }
+    using DBG_CONTINUE
+    dmn_event:
+    {
+      kind:           LoadModule
+      exception_kind: Null
+      process:        [322122547231]
+      thread:         [0]
+      module:         [322122547234]
+      arch:           x64
+      address:        0x7ff8aff60000
+      string:         "C:\Windows\System32\ws2_32.dll"
+      ip_vaddr:       0x0
+    }
+  }
+
+  step_rule: load_module -> resolve traps
+  new_traps:
+  {
+  }
+
+  stop_cause: 0
+  get_next_event:
+  {
+    dmn_ctrl_run:
+    {
+      single_step_thread:         [0x0]
+      ignore_previous_exception:  1
+      run_entities_are_unfrozen:  0
+      run_entities_are_processes: 0
+      run_entity_count:           0
+      run_entities:
+      {
+      }
+      trap_count:                 0
+      traps:
+      {
+      }
+    }
+    using DBG_CONTINUE
+    dmn_event:
+    {
+      kind:           LoadModule
+      exception_kind: Null
+      process:        [322122547231]
+      thread:         [0]
+      module:         [322122547229]
+      arch:           x64
+      address:        0x7ff8af260000
+      string:         "C:\Windows\System32\rpcrt4.dll"
+      ip_vaddr:       0x0
+    }
+  }
+
+  step_rule: load_module -> resolve traps
+  new_traps:
+  {
+  }
+
+  stop_cause: 0
+  get_next_event:
+  {
+    dmn_ctrl_run:
+    {
+      single_step_thread:         [0x0]
+      ignore_previous_exception:  1
+      run_entities_are_unfrozen:  0
+      run_entities_are_processes: 0
+      run_entity_count:           0
+      run_entities:
+      {
+      }
+      trap_count:                 0
+      traps:
+      {
+      }
+    }
+    using DBG_CONTINUE
+    dmn_event:
+    {
+      kind:           CreateThread
+      exception_kind: Null
+      process:        [322122547231]
+      thread:         [390842023959]
+      module:         [0]
+      arch:           x64
+      address:        0x0
+      string:         ""
+      ip_vaddr:       0x0
+    }
+  }
+
+  stop_cause: 0
+  get_next_event:
+  {
+    dmn_ctrl_run:
+    {
+      single_step_thread:         [0x0]
+      ignore_previous_exception:  1
+      run_entities_are_unfrozen:  0
+      run_entities_are_processes: 0
+      run_entity_count:           0
+      run_entities:
+      {
+      }
+      trap_count:                 0
+      traps:
+      {
+      }
+    }
+    using DBG_CONTINUE
+    dmn_event:
+    {
+      kind:           CreateThread
+      exception_kind: Null
+      process:        [322122547231]
+      thread:         [339302416409]
+      module:         [0]
+      arch:           x64
+      address:        0x0
+      string:         ""
+      ip_vaddr:       0x0
+    }
+  }
+
+  stop_cause: 0
+  get_next_event:
+  {
+    dmn_ctrl_run:
+    {
+      single_step_thread:         [0x0]
+      ignore_previous_exception:  1
+      run_entities_are_unfrozen:  0
+      run_entities_are_processes: 0
+      run_entity_count:           0
+      run_entities:
+      {
+      }
+      trap_count:                 0
+      traps:
+      {
+      }
+    }
+    using DBG_CONTINUE
+    dmn_event:
+    {
+      kind:           LoadModule
+      exception_kind: Null
+      process:        [322122547231]
+      thread:         [0]
+      module:         [356482285594]
+      arch:           x64
+      address:        0x7ff8af520000
+      string:         "C:\Windows\System32\advapi32.dll"
+      ip_vaddr:       0x0
+    }
+  }
+
+  step_rule: load_module -> resolve traps
+  new_traps:
+  {
+  }
+
+  stop_cause: 0
+  get_next_event:
+  {
+    dmn_ctrl_run:
+    {
+      single_step_thread:         [0x0]
+      ignore_previous_exception:  1
+      run_entities_are_unfrozen:  0
+      run_entities_are_processes: 0
+      run_entity_count:           0
+      run_entities:
+      {
+      }
+      trap_count:                 0
+      traps:
+      {
+      }
+    }
+    using DBG_CONTINUE
+    dmn_event:
+    {
+      kind:           LoadModule
+      exception_kind: Null
+      process:        [322122547231]
+      thread:         [0]
+      module:         [347892351009]
+      arch:           x64
+      address:        0x7ffff2cd0000
+      string:         "C:\Users\brevi\dev\Span\out\Debug\tests\LLVM-C.dll"
+      ip_vaddr:       0x0
+    }
+    open_debug_info: {"C:/Users/brevi/dev/vcpkg/buildtrees/llvm/x64-windows-dbg/bin/LLVM-C.pdb", 0x3c3323beb463}
+  }
+
+  step_rule: load_module -> resolve traps
+  new_traps:
+  {
+  }
+
+  stop_cause: 0
+  get_next_event:
+  {
+    dmn_ctrl_run:
+    {
+      single_step_thread:         [0x0]
+      ignore_previous_exception:  1
+      run_entities_are_unfrozen:  0
+      run_entities_are_processes: 0
+      run_entity_count:           0
+      run_entities:
+      {
+      }
+      trap_count:                 0
+      traps:
+      {
+      }
+    }
+    using DBG_CONTINUE
+    dmn_event:
+    {
+      kind:           LoadModule
+      exception_kind: Null
+      process:        [322122547231]
+      thread:         [0]
+      module:         [330712481811]
+      arch:           x64
+      address:        0x7ff8aeec0000
+      string:         "C:\Windows\System32\msvcrt.dll"
+      ip_vaddr:       0x0
+    }
+  }
+
+  step_rule: load_module -> resolve traps
+  new_traps:
+  {
+  }
+
+  stop_cause: 0
+  get_next_event:
+  {
+    dmn_ctrl_run:
+    {
+      single_step_thread:         [0x0]
+      ignore_previous_exception:  1
+      run_entities_are_unfrozen:  0
+      run_entities_are_processes: 0
+      run_entity_count:           0
+      run_entities:
+      {
+      }
+      trap_count:                 0
+      traps:
+      {
+      }
+    }
+    using DBG_CONTINUE
+    dmn_event:
+    {
+      kind:           LoadModule
+      exception_kind: Null
+      process:        [322122547231]
+      thread:         [0]
+      module:         [356482285589]
+      arch:           x64
+      address:        0x7ff8871f0000
+      string:         "C:\Windows\System32\msvcp140d.dll"
+      ip_vaddr:       0x0
+    }
+  }
+
+  step_rule: load_module -> resolve traps
+  new_traps:
+  {
+  }
+
+  stop_cause: 0
+  get_next_event:
+  {
+    dmn_ctrl_run:
+    {
+      single_step_thread:         [0x0]
+      ignore_previous_exception:  1
+      run_entities_are_unfrozen:  0
+      run_entities_are_processes: 0
+      run_entity_count:           0
+      run_entities:
+      {
+      }
+      trap_count:                 0
+      traps:
+      {
+      }
+    }
+    using DBG_CONTINUE
+    dmn_event:
+    {
+      kind:           LoadModule
+      exception_kind: Null
+      process:        [322122547231]
+      thread:         [0]
+      module:         [339302416404]
+      arch:           x64
+      address:        0x7ff8b0be0000
+      string:         "C:\Windows\System32\sechost.dll"
+      ip_vaddr:       0x0
+    }
+  }
+
+  step_rule: load_module -> resolve traps
+  new_traps:
+  {
+  }
+
+  stop_cause: 0
+  get_next_event:
+  {
+    dmn_ctrl_run:
+    {
+      single_step_thread:         [0x0]
+      ignore_previous_exception:  1
+      run_entities_are_unfrozen:  0
+      run_entities_are_processes: 0
+      run_entity_count:           0
+      run_entities:
+      {
+      }
+      trap_count:                 0
+      traps:
+      {
+      }
+    }
+    using DBG_CONTINUE
+    dmn_event:
+    {
+      kind:           LoadModule
+      exception_kind: Null
+      process:        [322122547231]
+      thread:         [0]
+      module:         [322122547218]
+      arch:           x64
+      address:        0x7ff8950f0000
+      string:         "C:\Windows\System32\vcruntime140d.dll"
+      ip_vaddr:       0x0
+    }
+  }
+
+  step_rule: load_module -> resolve traps
+  new_traps:
+  {
+  }
+
+  stop_cause: 0
+  get_next_event:
+  {
+    dmn_ctrl_run:
+    {
+      single_step_thread:         [0x0]
+      ignore_previous_exception:  1
+      run_entities_are_unfrozen:  0
+      run_entities_are_processes: 0
+      run_entity_count:           0
+      run_entities:
+      {
+      }
+      trap_count:                 0
+      traps:
+      {
+      }
+    }
+    using DBG_CONTINUE
+    dmn_event:
+    {
+      kind:           LoadModule
+      exception_kind: Null
+      process:        [322122547231]
+      thread:         [0]
+      module:         [322122547217]
+      arch:           x64
+      address:        0x7ff8a1f20000
+      string:         "C:\Windows\System32\vcruntime140_1d.dll"
+      ip_vaddr:       0x0
+    }
+  }
+
+  step_rule: load_module -> resolve traps
+  new_traps:
+  {
+  }
+
+  stop_cause: 0
+  get_next_event:
+  {
+    dmn_ctrl_run:
+    {
+      single_step_thread:         [0x0]
+      ignore_previous_exception:  1
+      run_entities_are_unfrozen:  0
+      run_entities_are_processes: 0
+      run_entity_count:           0
+      run_entities:
+      {
+      }
+      trap_count:                 0
+      traps:
+      {
+      }
+    }
+    using DBG_CONTINUE
+    dmn_event:
+    {
+      kind:           LoadModule
+      exception_kind: Null
+      process:        [322122547231]
+      thread:         [0]
+      module:         [322122547216]
+      arch:           x64
+      address:        0x7ff8afae0000
+      string:         "C:\Windows\System32\oleaut32.dll"
+      ip_vaddr:       0x0
+    }
+  }
+
+  step_rule: load_module -> resolve traps
+  new_traps:
+  {
+  }
+
+  stop_cause: 0
+  get_next_event:
+  {
+    dmn_ctrl_run:
+    {
+      single_step_thread:         [0x0]
+      ignore_previous_exception:  1
+      run_entities_are_unfrozen:  0
+      run_entities_are_processes: 0
+      run_entity_count:           0
+      run_entities:
+      {
+      }
+      trap_count:                 0
+      traps:
+      {
+      }
+    }
+    using DBG_CONTINUE
+    dmn_event:
+    {
+      kind:           LoadModule
+      exception_kind: Null
+      process:        [322122547231]
+      thread:         [0]
+      module:         [339302416398]
+      arch:           x64
+      address:        0x7ff8affe0000
+      string:         "C:\Windows\System32\shell32.dll"
+      ip_vaddr:       0x0
+    }
+  }
+
+  step_rule: load_module -> resolve traps
+  new_traps:
+  {
+  }
+
+  stop_cause: 0
+  get_next_event:
+  {
+    dmn_ctrl_run:
+    {
+      single_step_thread:         [0x0]
+      ignore_previous_exception:  1
+      run_entities_are_unfrozen:  0
+      run_entities_are_processes: 0
+      run_entity_count:           0
+      run_entities:
+      {
+      }
+      trap_count:                 0
+      traps:
+      {
+      }
+    }
+    using DBG_CONTINUE
+    dmn_event:
+    {
+      kind:           LoadModule
+      exception_kind: Null
+      process:        [322122547231]
+      thread:         [0]
+      module:         [339302416399]
+      arch:           x64
+      address:        0x7ff8ae890000
+      string:         "C:\Windows\System32\msvcp_win.dll"
+      ip_vaddr:       0x0
+    }
+  }
+
+  step_rule: load_module -> resolve traps
+  new_traps:
+  {
+  }
+
+  stop_cause: 0
+  get_next_event:
+  {
+    dmn_ctrl_run:
+    {
+      single_step_thread:         [0x0]
+      ignore_previous_exception:  1
+      run_entities_are_unfrozen:  0
+      run_entities_are_processes: 0
+      run_entity_count:           0
+      run_entities:
+      {
+      }
+      trap_count:                 0
+      traps:
+      {
+      }
+    }
+    using DBG_CONTINUE
+    dmn_event:
+    {
+      kind:           LoadModule
+      exception_kind: Null
+      process:        [322122547231]
+      thread:         [0]
+      module:         [365072220169]
+      arch:           x64
+      address:        0x24473380000
+      string:         "C:\Windows\System32\msvcp_win.dll"
+      ip_vaddr:       0x0
+    }
+  }
+
+  step_rule: load_module -> resolve traps
+  new_traps:
+  {
+  }
+
+  stop_cause: 0
+  get_next_event:
+  {
+    dmn_ctrl_run:
+    {
+      single_step_thread:         [0x0]
+      ignore_previous_exception:  1
+      run_entities_are_unfrozen:  0
+      run_entities_are_processes: 0
+      run_entity_count:           0
+      run_entities:
+      {
+      }
+      trap_count:                 0
+      traps:
+      {
+      }
+    }
+    using DBG_CONTINUE
+    dmn_event:
+    {
+      kind:           LoadModule
+      exception_kind: Null
+      process:        [322122547231]
+      thread:         [0]
+      module:         [322122547203]
+      arch:           x64
+      address:        0x7ff84cd50000
+      string:         "C:\Windows\System32\ucrtbased.dll"
+      ip_vaddr:       0x0
+    }
+  }
+
+  step_rule: load_module -> resolve traps
+  new_traps:
+  {
+  }
+
+  stop_cause: 0
+  get_next_event:
+  {
+    dmn_ctrl_run:
+    {
+      single_step_thread:         [0x0]
+      ignore_previous_exception:  1
+      run_entities_are_unfrozen:  0
+      run_entities_are_processes: 0
+      run_entity_count:           0
+      run_entities:
+      {
+      }
+      trap_count:                 0
+      traps:
+      {
+      }
+    }
+    using DBG_CONTINUE
+    dmn_event:
+    {
+      kind:           UnloadModule
+      exception_kind: Null
+      process:        [322122547231]
+      thread:         [0]
+      module:         [365072220169]
+      arch:           Null
+      address:        0x0
+      string:         "C:\Windows\System32\msvcp_win.dll"
+      ip_vaddr:       0x0
+    }
+  }
+
+  stop_cause: 0
+  get_next_event:
+  {
+    dmn_ctrl_run:
+    {
+      single_step_thread:         [0x0]
+      ignore_previous_exception:  1
+      run_entities_are_unfrozen:  0
+      run_entities_are_processes: 0
+      run_entity_count:           0
+      run_entities:
+      {
+      }
+      trap_count:                 0
+      traps:
+      {
+      }
+    }
+    using DBG_CONTINUE
+    dmn_event:
+    {
+      kind:           LoadModule
+      exception_kind: Null
+      process:        [322122547231]
+      thread:         [0]
+      module:         [373662154761]
+      arch:           x64
+      address:        0x24473430000
+      string:         "C:\Windows\System32\ucrtbased.dll"
+      ip_vaddr:       0x0
+    }
+  }
+
+  step_rule: load_module -> resolve traps
+  new_traps:
+  {
+  }
+
+  stop_cause: 0
+  get_next_event:
+  {
+    dmn_ctrl_run:
+    {
+      single_step_thread:         [0x0]
+      ignore_previous_exception:  1
+      run_entities_are_unfrozen:  0
+      run_entities_are_processes: 0
+      run_entity_count:           0
+      run_entities:
+      {
+      }
+      trap_count:                 0
+      traps:
+      {
+      }
+    }
+    using DBG_CONTINUE
+    dmn_event:
+    {
+      kind:           UnloadModule
+      exception_kind: Null
+      process:        [322122547231]
+      thread:         [0]
+      module:         [373662154761]
+      arch:           Null
+      address:        0x0
+      string:         "C:\Windows\System32\ucrtbased.dll"
+      ip_vaddr:       0x0
+    }
+  }
+
+  stop_cause: 0
+  get_next_event:
+  {
+    dmn_ctrl_run:
+    {
+      single_step_thread:         [0x0]
+      ignore_previous_exception:  1
+      run_entities_are_unfrozen:  0
+      run_entities_are_processes: 0
+      run_entity_count:           0
+      run_entities:
+      {
+      }
+      trap_count:                 0
+      traps:
+      {
+      }
+    }
+    using DBG_CONTINUE
+    dmn_event:
+    {
+      kind:           LoadModule
+      exception_kind: Null
+      process:        [322122547231]
+      thread:         [0]
+      module:         [382252089353]
+      arch:           x64
+      address:        0x7ff8ae070000
+      string:         "C:\Windows\System32\ucrtbase.dll"
+      ip_vaddr:       0x0
+    }
+  }
+
+  step_rule: load_module -> resolve traps
+  new_traps:
+  {
+  }
+
+  stop_cause: 0
+  get_next_event:
+  {
+    dmn_ctrl_run:
+    {
+      single_step_thread:         [0x0]
+      ignore_previous_exception:  1
+      run_entities_are_unfrozen:  0
+      run_entities_are_processes: 0
+      run_entity_count:           0
+      run_entities:
+      {
+      }
+      trap_count:                 0
+      traps:
+      {
+      }
+    }
+    using DBG_CONTINUE
+    dmn_event:
+    {
+      kind:           LoadModule
+      exception_kind: Null
+      process:        [322122547231]
+      thread:         [0]
+      module:         [373662154765]
+      arch:           x64
+      address:        0x24473660000
+      string:         "C:\Windows\System32\ucrtbase.dll"
+      ip_vaddr:       0x0
+    }
+  }
+
+  step_rule: load_module -> resolve traps
+  new_traps:
+  {
+  }
+
+  stop_cause: 0
+  get_next_event:
+  {
+    dmn_ctrl_run:
+    {
+      single_step_thread:         [0x0]
+      ignore_previous_exception:  1
+      run_entities_are_unfrozen:  0
+      run_entities_are_processes: 0
+      run_entity_count:           0
+      run_entities:
+      {
+      }
+      trap_count:                 0
+      traps:
+      {
+      }
+    }
+    using DBG_CONTINUE
+    dmn_event:
+    {
+      kind:           UnloadModule
+      exception_kind: Null
+      process:        [322122547231]
+      thread:         [0]
+      module:         [373662154765]
+      arch:           Null
+      address:        0x0
+      string:         "C:\Windows\System32\ucrtbase.dll"
+      ip_vaddr:       0x0
+    }
+  }
+
+  stop_cause: 0
+  get_next_event:
+  {
+    dmn_ctrl_run:
+    {
+      single_step_thread:         [0x0]
+      ignore_previous_exception:  1
+      run_entities_are_unfrozen:  0
+      run_entities_are_processes: 0
+      run_entity_count:           0
+      run_entities:
+      {
+      }
+      trap_count:                 0
+      traps:
+      {
+      }
+    }
+    using DBG_CONTINUE
+    dmn_event:
+    {
+      kind:           LoadModule
+      exception_kind: Null
+      process:        [322122547231]
+      thread:         [0]
+      module:         [382252089357]
+      arch:           x64
+      address:        0x7ff8afbd0000
+      string:         "C:\Windows\System32\combase.dll"
+      ip_vaddr:       0x0
+    }
+  }
+
+  step_rule: load_module -> resolve traps
+  new_traps:
+  {
+  }
+
+  stop_cause: 0
+  get_next_event:
+  {
+    dmn_ctrl_run:
+    {
+      single_step_thread:         [0x0]
+      ignore_previous_exception:  1
+      run_entities_are_unfrozen:  0
+      run_entities_are_processes: 0
+      run_entity_count:           0
+      run_entities:
+      {
+      }
+      trap_count:                 0
+      traps:
+      {
+      }
+    }
+    using DBG_CONTINUE
+    dmn_event:
+    {
+      kind:           LoadModule
+      exception_kind: Null
+      process:        [322122547231]
+      thread:         [0]
+      module:         [279172874252]
+      arch:           x64
+      address:        0x7ff8aec40000
+      string:         "C:\Windows\System32\user32.dll"
+      ip_vaddr:       0x0
+    }
+  }
+
+  step_rule: load_module -> resolve traps
+  new_traps:
+  {
+  }
+
+  stop_cause: 0
+  get_next_event:
+  {
+    dmn_ctrl_run:
+    {
+      single_step_thread:         [0x0]
+      ignore_previous_exception:  1
+      run_entities_are_unfrozen:  0
+      run_entities_are_processes: 0
+      run_entity_count:           0
+      run_entities:
+      {
+      }
+      trap_count:                 0
+      traps:
+      {
+      }
+    }
+    using DBG_CONTINUE
+    dmn_event:
+    {
+      kind:           LoadModule
+      exception_kind: Null
+      process:        [322122547231]
+      thread:         [0]
+      module:         [330712481816]
+      arch:           x64
+      address:        0x7ff8ae940000
+      string:         "C:\Windows\System32\win32u.dll"
+      ip_vaddr:       0x0
+    }
+  }
+
+  step_rule: load_module -> resolve traps
+  new_traps:
+  {
+  }
+
+  stop_cause: 0
+  get_next_event:
+  {
+    dmn_ctrl_run:
+    {
+      single_step_thread:         [0x0]
+      ignore_previous_exception:  1
+      run_entities_are_unfrozen:  0
+      run_entities_are_processes: 0
+      run_entity_count:           0
+      run_entities:
+      {
+      }
+      trap_count:                 0
+      traps:
+      {
+      }
+    }
+    using DBG_CONTINUE
+    dmn_event:
+    {
+      kind:           LoadModule
+      exception_kind: Null
+      process:        [322122547231]
+      thread:         [0]
+      module:         [322122547235]
+      arch:           x64
+      address:        0x7ff8af3a0000
+      string:         "C:\Windows\System32\gdi32.dll"
+      ip_vaddr:       0x0
+    }
+  }
+
+  step_rule: load_module -> resolve traps
+  new_traps:
+  {
+  }
+
+  stop_cause: 0
+  get_next_event:
+  {
+    dmn_ctrl_run:
+    {
+      single_step_thread:         [0x0]
+      ignore_previous_exception:  1
+      run_entities_are_unfrozen:  0
+      run_entities_are_processes: 0
+      run_entity_count:           0
+      run_entities:
+      {
+      }
+      trap_count:                 0
+      traps:
+      {
+      }
+    }
+    using DBG_CONTINUE
+    dmn_event:
+    {
+      kind:           LoadModule
+      exception_kind: Null
+      process:        [322122547231]
+      thread:         [0]
+      module:         [313532612645]
+      arch:           x64
+      address:        0x7ff8949a0000
+      string:         "C:\Users\brevi\dev\Span\out\Debug\tests\zlibd1.dll"
+      ip_vaddr:       0x0
+    }
+    open_debug_info: {"C:/Users/brevi/dev/vcpkg/buildtrees/zlib/x64-windows-dbg/zlibd.pdb", 0x3c3323aa2556}
+  }
+
+  step_rule: load_module -> resolve traps
+  new_traps:
+  {
+  }
+
+  stop_cause: 0
+  get_next_event:
+  {
+    dmn_ctrl_run:
+    {
+      single_step_thread:         [0x0]
+      ignore_previous_exception:  1
+      run_entities_are_unfrozen:  0
+      run_entities_are_processes: 0
+      run_entity_count:           0
+      run_entities:
+      {
+      }
+      trap_count:                 0
+      traps:
+      {
+      }
+    }
+    using DBG_CONTINUE
+    dmn_event:
+    {
+      kind:           LoadModule
+      exception_kind: Null
+      process:        [322122547231]
+      thread:         [0]
+      module:         [330712481828]
+      arch:           x64
+      address:        0x7ff84cb80000
+      string:         "C:\Users\brevi\dev\Span\out\Debug\tests\zstd.dll"
+      ip_vaddr:       0x0
+    }
+    open_debug_info: {"C:/Users/brevi/dev/vcpkg/buildtrees/zstd/x64-windows-dbg/lib/zstd.pdb", 0x3c3323aa4774}
+  }
+
+  step_rule: load_module -> resolve traps
+  new_traps:
+  {
+  }
+
+  stop_cause: 0
+  get_next_event:
+  {
+    dmn_ctrl_run:
+    {
+      single_step_thread:         [0x0]
+      ignore_previous_exception:  1
+      run_entities_are_unfrozen:  0
+      run_entities_are_processes: 0
+      run_entity_count:           0
+      run_entities:
+      {
+      }
+      trap_count:                 0
+      traps:
+      {
+      }
+    }
+    using DBG_CONTINUE
+    dmn_event:
+    {
+      kind:           LoadModule
+      exception_kind: Null
+      process:        [322122547231]
+      thread:         [0]
+      module:         [322122547210]
+      arch:           x64
+      address:        0x7ff8aeaf0000
+      string:         "C:\Windows\System32\gdi32full.dll"
+      ip_vaddr:       0x0
+    }
+  }
+
+  step_rule: load_module -> resolve traps
+  new_traps:
+  {
+  }
+
+  stop_cause: 0
+  get_next_event:
+  {
+    dmn_ctrl_run:
+    {
+      single_step_thread:         [0x0]
+      ignore_previous_exception:  1
+      run_entities_are_unfrozen:  0
+      run_entities_are_processes: 0
+      run_entity_count:           0
+      run_entities:
+      {
+      }
+      trap_count:                 0
+      traps:
+      {
+      }
+    }
+    using DBG_CONTINUE
+    dmn_event:
+    {
+      kind:           LoadModule
+      exception_kind: Null
+      process:        [322122547231]
+      thread:         [0]
+      module:         [330712481799]
+      arch:           x64
+      address:        0x7ff8ae1c0000
+      string:         "C:\Windows\System32\WinTypes.dll"
+      ip_vaddr:       0x0
+    }
+  }
+
+  step_rule: load_module -> resolve traps
+  new_traps:
+  {
+  }
+
+  stop_cause: 0
+  get_next_event:
+  {
+    dmn_ctrl_run:
+    {
+      single_step_thread:         [0x0]
+      ignore_previous_exception:  1
+      run_entities_are_unfrozen:  0
+      run_entities_are_processes: 0
+      run_entity_count:           0
+      run_entities:
+      {
+      }
+      trap_count:                 0
+      traps:
+      {
+      }
+    }
+    using DBG_CONTINUE
+    dmn_event:
+    {
+      kind:           LoadModule
+      exception_kind: Null
+      process:        [322122547231]
+      thread:         [0]
+      module:         [322122547211]
+      arch:           x64
+      address:        0x7ff8af5e0000
+      string:         "C:\Windows\System32\ole32.dll"
+      ip_vaddr:       0x0
+    }
+  }
+
+  step_rule: load_module -> resolve traps
+  new_traps:
+  {
+  }
+
+  stop_cause: 0
+  get_next_event:
+  {
+    dmn_ctrl_run:
+    {
+      single_step_thread:         [0x0]
+      ignore_previous_exception:  1
+      run_entities_are_unfrozen:  0
+      run_entities_are_processes: 0
+      run_entity_count:           0
+      run_entities:
+      {
+      }
+      trap_count:                 0
+      traps:
+      {
+      }
+    }
+    using DBG_CONTINUE
+    dmn_event:
+    {
+      kind:           HandshakeComplete
+      exception_kind: Null
+      process:        [322122547231]
+      thread:         [322122547205]
+      module:         [0]
+      arch:           Null
+      address:        0x0
+      string:         ""
+      ip_vaddr:       0x7ff8b0fc4199
+    }
+  }
+
+  stop_cause: 0
+  get_next_event:
+  {
+    dmn_ctrl_run:
+    {
+      single_step_thread:         [0x0]
+      ignore_previous_exception:  1
+      run_entities_are_unfrozen:  0
+      run_entities_are_processes: 0
+      run_entity_count:           0
+      run_entities:
+      {
+      }
+      trap_count:                 0
+      traps:
+      {
+      }
+    }
+    using DBG_CONTINUE
+    dmn_event:
+    {
+      kind:           LoadModule
+      exception_kind: Null
+      process:        [322122547231]
+      thread:         [0]
+      module:         [279172874267]
+      arch:           x64
+      address:        0x7ff8af4e0000
+      string:         "C:\Windows\System32\imm32.dll"
+      ip_vaddr:       0x0
+    }
+  }
+
+  step_rule: load_module -> resolve traps
+  new_traps:
+  {
+  }
+
+  stop_cause: 0
+  get_next_event:
+  {
+    dmn_ctrl_run:
+    {
+      single_step_thread:         [0x0]
+      ignore_previous_exception:  1
+      run_entities_are_unfrozen:  0
+      run_entities_are_processes: 0
+      run_entity_count:           0
+      run_entities:
+      {
+      }
+      trap_count:                 0
+      traps:
+      {
+      }
+    }
+    using DBG_CONTINUE
+    dmn_event:
+    {
+      kind:           LoadModule
+      exception_kind: Null
+      process:        [322122547231]
+      thread:         [0]
+      module:         [330712481794]
+      arch:           x64
+      address:        0x7ff895fb0000
+      string:         "C:\Program Files\Windhawk\Engine\1.6.1\64\windhawk.dll"
+      ip_vaddr:       0x0
+    }
+  }
+
+  step_rule: load_module -> resolve traps
+  new_traps:
+  {
+  }
+
+  stop_cause: 0
+  get_next_event:
+  {
+    dmn_ctrl_run:
+    {
+      single_step_thread:         [0x0]
+      ignore_previous_exception:  1
+      run_entities_are_unfrozen:  0
+      run_entities_are_processes: 0
+      run_entity_count:           0
+      run_entities:
+      {
+      }
+      trap_count:                 0
+      traps:
+      {
+      }
+    }
+    using DBG_CONTINUE
+    dmn_event:
+    {
+      kind:           CreateThread
+      exception_kind: Null
+      process:        [322122547231]
+      thread:         [330712481793]
+      module:         [0]
+      arch:           x64
+      address:        0x0
+      string:         ""
+      ip_vaddr:       0x0
+    }
+  }
+
+  stop_cause: 0
+  get_next_event:
+  {
+    dmn_ctrl_run:
+    {
+      single_step_thread:         [0x0]
+      ignore_previous_exception:  1
+      run_entities_are_unfrozen:  0
+      run_entities_are_processes: 0
+      run_entity_count:           0
+      run_entities:
+      {
+      }
+      trap_count:                 0
+      traps:
+      {
+      }
+    }
+    using DBG_CONTINUE
+    using DBG_CONTINUE
+    dmn_event:
+    {
+      kind:           Trap
+      exception_kind: Null
+      process:        [322122547231]
+      thread:         [322122547205]
+      module:         [0]
+      arch:           Null
+      address:        0x0
+      string:         ""
+      ip_vaddr:       0x7ff64f9612fb
+    }
+  }
+
+  step_rule: unexpected -> hard_stop
+  stop_cause: 5
+}
+
+user2ctrl_msg:{kind:"KillAll"}
+dmn_ctrl_run:
+{
+  single_step_thread:         [0x0]
+  ignore_previous_exception:  0
+  run_entities_are_unfrozen:  0
+  run_entities_are_processes: 0
+  run_entity_count:           0
+  run_entities:
+  {
+  }
+  trap_count:                 0
+  traps:
+  {
+  }
+}
+using DBG_CONTINUE
+dmn_event:
+{
+  kind:           ExitThread
+  exception_kind: Null
+  process:        [322122547231]
+  thread:         [339302416409]
+  module:         [0]
+  arch:           Null
+  address:        0x0
+  string:         ""
+  ip_vaddr:       0x0
+}
+dmn_ctrl_run:
+{
+  single_step_thread:         [0x0]
+  ignore_previous_exception:  1
+  run_entities_are_unfrozen:  0
+  run_entities_are_processes: 0
+  run_entity_count:           0
+  run_entities:
+  {
+  }
+  trap_count:                 0
+  traps:
+  {
+  }
+}
+using DBG_CONTINUE
+dmn_event:
+{
+  kind:           ExitThread
+  exception_kind: Null
+  process:        [322122547231]
+  thread:         [390842023959]
+  module:         [0]
+  arch:           Null
+  address:        0x0
+  string:         ""
+  ip_vaddr:       0x0
+}
+dmn_ctrl_run:
+{
+  single_step_thread:         [0x0]
+  ignore_previous_exception:  1
+  run_entities_are_unfrozen:  0
+  run_entities_are_processes: 0
+  run_entity_count:           0
+  run_entities:
+  {
+  }
+  trap_count:                 0
+  traps:
+  {
+  }
+}
+using DBG_CONTINUE
+dmn_event:
+{
+  kind:           ExitThread
+  exception_kind: Null
+  process:        [322122547231]
+  thread:         [330712481793]
+  module:         [0]
+  arch:           Null
+  address:        0x0
+  string:         ""
+  ip_vaddr:       0x0
+}
+dmn_ctrl_run:
+{
+  single_step_thread:         [0x0]
+  ignore_previous_exception:  1
+  run_entities_are_unfrozen:  0
+  run_entities_are_processes: 0
+  run_entity_count:           0
+  run_entities:
+  {
+  }
+  trap_count:                 0
+  traps:
+  {
+  }
+}
+using DBG_CONTINUE
+dmn_event:
+{
+  kind:           ExitThread
+  exception_kind: Null
+  process:        [322122547231]
+  thread:         [330712481800]
+  module:         [0]
+  arch:           Null
+  address:        0x0
+  string:         ""
+  ip_vaddr:       0x0
+}
+dmn_ctrl_run:
+{
+  single_step_thread:         [0x0]
+  ignore_previous_exception:  1
+  run_entities_are_unfrozen:  0
+  run_entities_are_processes: 0
+  run_entity_count:           0
+  run_entities:
+  {
+  }
+  trap_count:                 0
+  traps:
+  {
+  }
+}
+using DBG_CONTINUE
+dmn_event:
+{
+  kind:           ExitThread
+  exception_kind: Null
+  process:        [322122547231]
+  thread:         [322122547205]
+  module:         [0]
+  arch:           Null
+  address:        0x0
+  string:         ""
+  ip_vaddr:       0x0
+}
+dmn_event:
+{
+  kind:           UnloadModule
+  exception_kind: Null
+  process:        [322122547231]
+  thread:         [0]
+  module:         [373662154784]
+  arch:           Null
+  address:        0x0
+  string:         "C:\Users\brevi\dev\Span\out\Debug\tests\span_test_scratch.exe"
+  ip_vaddr:       0x0
+}
+close_debug_info: {"C:/Users/brevi/dev/Span/out/Debug/tests/span_test_scratch.pdb", 0x3c33623d986f}
+dmn_event:
+{
+  kind:           UnloadModule
+  exception_kind: Null
+  process:        [322122547231]
+  thread:         [0]
+  module:         [330712481814]
+  arch:           Null
+  address:        0x0
+  string:         "C:\Windows\System32\ntdll.dll"
+  ip_vaddr:       0x0
+}
+dmn_event:
+{
+  kind:           UnloadModule
+  exception_kind: Null
+  process:        [322122547231]
+  thread:         [0]
+  module:         [322122547204]
+  arch:           Null
+  address:        0x0
+  string:         "C:\Windows\System32\kernel32.dll"
+  ip_vaddr:       0x0
+}
+dmn_event:
+{
+  kind:           UnloadModule
+  exception_kind: Null
+  process:        [322122547231]
+  thread:         [0]
+  module:         [347892351006]
+  arch:           Null
+  address:        0x0
+  string:         "C:\Windows\System32\KernelBase.dll"
+  ip_vaddr:       0x0
+}
+dmn_event:
+{
+  kind:           UnloadModule
+  exception_kind: Null
+  process:        [322122547231]
+  thread:         [0]
+  module:         [322122547234]
+  arch:           Null
+  address:        0x0
+  string:         "C:\Windows\System32\ws2_32.dll"
+  ip_vaddr:       0x0
+}
+dmn_event:
+{
+  kind:           UnloadModule
+  exception_kind: Null
+  process:        [322122547231]
+  thread:         [0]
+  module:         [322122547229]
+  arch:           Null
+  address:        0x0
+  string:         "C:\Windows\System32\rpcrt4.dll"
+  ip_vaddr:       0x0
+}
+dmn_event:
+{
+  kind:           UnloadModule
+  exception_kind: Null
+  process:        [322122547231]
+  thread:         [0]
+  module:         [356482285594]
+  arch:           Null
+  address:        0x0
+  string:         "C:\Windows\System32\advapi32.dll"
+  ip_vaddr:       0x0
+}
+dmn_event:
+{
+  kind:           UnloadModule
+  exception_kind: Null
+  process:        [322122547231]
+  thread:         [0]
+  module:         [347892351009]
+  arch:           Null
+  address:        0x0
+  string:         "C:\Users\brevi\dev\Span\out\Debug\tests\LLVM-C.dll"
+  ip_vaddr:       0x0
+}
+close_debug_info: {"C:/Users/brevi/dev/vcpkg/buildtrees/llvm/x64-windows-dbg/bin/LLVM-C.pdb", 0x3c3323beb463}
+dmn_event:
+{
+  kind:           UnloadModule
+  exception_kind: Null
+  process:        [322122547231]
+  thread:         [0]
+  module:         [330712481811]
+  arch:           Null
+  address:        0x0
+  string:         "C:\Windows\System32\msvcrt.dll"
+  ip_vaddr:       0x0
+}
+dmn_event:
+{
+  kind:           UnloadModule
+  exception_kind: Null
+  process:        [322122547231]
+  thread:         [0]
+  module:         [356482285589]
+  arch:           Null
+  address:        0x0
+  string:         "C:\Windows\System32\msvcp140d.dll"
+  ip_vaddr:       0x0
+}
+dmn_event:
+{
+  kind:           UnloadModule
+  exception_kind: Null
+  process:        [322122547231]
+  thread:         [0]
+  module:         [339302416404]
+  arch:           Null
+  address:        0x0
+  string:         "C:\Windows\System32\sechost.dll"
+  ip_vaddr:       0x0
+}
+dmn_event:
+{
+  kind:           UnloadModule
+  exception_kind: Null
+  process:        [322122547231]
+  thread:         [0]
+  module:         [322122547218]
+  arch:           Null
+  address:        0x0
+  string:         "C:\Windows\System32\vcruntime140d.dll"
+  ip_vaddr:       0x0
+}
+dmn_event:
+{
+  kind:           UnloadModule
+  exception_kind: Null
+  process:        [322122547231]
+  thread:         [0]
+  module:         [322122547217]
+  arch:           Null
+  address:        0x0
+  string:         "C:\Windows\System32\vcruntime140_1d.dll"
+  ip_vaddr:       0x0
+}
+dmn_event:
+{
+  kind:           UnloadModule
+  exception_kind: Null
+  process:        [322122547231]
+  thread:         [0]
+  module:         [322122547216]
+  arch:           Null
+  address:        0x0
+  string:         "C:\Windows\System32\oleaut32.dll"
+  ip_vaddr:       0x0
+}
+dmn_event:
+{
+  kind:           UnloadModule
+  exception_kind: Null
+  process:        [322122547231]
+  thread:         [0]
+  module:         [339302416398]
+  arch:           Null
+  address:        0x0
+  string:         "C:\Windows\System32\shell32.dll"
+  ip_vaddr:       0x0
+}
+dmn_event:
+{
+  kind:           UnloadModule
+  exception_kind: Null
+  process:        [322122547231]
+  thread:         [0]
+  module:         [339302416399]
+  arch:           Null
+  address:        0x0
+  string:         "C:\Windows\System32\msvcp_win.dll"
+  ip_vaddr:       0x0
+}
+dmn_event:
+{
+  kind:           UnloadModule
+  exception_kind: Null
+  process:        [322122547231]
+  thread:         [0]
+  module:         [322122547203]
+  arch:           Null
+  address:        0x0
+  string:         "C:\Windows\System32\ucrtbased.dll"
+  ip_vaddr:       0x0
+}
+dmn_event:
+{
+  kind:           UnloadModule
+  exception_kind: Null
+  process:        [322122547231]
+  thread:         [0]
+  module:         [382252089353]
+  arch:           Null
+  address:        0x0
+  string:         "C:\Windows\System32\ucrtbase.dll"
+  ip_vaddr:       0x0
+}
+dmn_event:
+{
+  kind:           UnloadModule
+  exception_kind: Null
+  process:        [322122547231]
+  thread:         [0]
+  module:         [382252089357]
+  arch:           Null
+  address:        0x0
+  string:         "C:\Windows\System32\combase.dll"
+  ip_vaddr:       0x0
+}
+dmn_event:
+{
+  kind:           UnloadModule
+  exception_kind: Null
+  process:        [322122547231]
+  thread:         [0]
+  module:         [279172874252]
+  arch:           Null
+  address:        0x0
+  string:         "C:\Windows\System32\user32.dll"
+  ip_vaddr:       0x0
+}
+dmn_event:
+{
+  kind:           UnloadModule
+  exception_kind: Null
+  process:        [322122547231]
+  thread:         [0]
+  module:         [330712481816]
+  arch:           Null
+  address:        0x0
+  string:         "C:\Windows\System32\win32u.dll"
+  ip_vaddr:       0x0
+}
+dmn_event:
+{
+  kind:           UnloadModule
+  exception_kind: Null
+  process:        [322122547231]
+  thread:         [0]
+  module:         [322122547235]
+  arch:           Null
+  address:        0x0
+  string:         "C:\Windows\System32\gdi32.dll"
+  ip_vaddr:       0x0
+}
+dmn_event:
+{
+  kind:           UnloadModule
+  exception_kind: Null
+  process:        [322122547231]
+  thread:         [0]
+  module:         [313532612645]
+  arch:           Null
+  address:        0x0
+  string:         "C:\Users\brevi\dev\Span\out\Debug\tests\zlibd1.dll"
+  ip_vaddr:       0x0
+}
+close_debug_info: {"C:/Users/brevi/dev/vcpkg/buildtrees/zlib/x64-windows-dbg/zlibd.pdb", 0x3c3323aa2556}
+dmn_event:
+{
+  kind:           UnloadModule
+  exception_kind: Null
+  process:        [322122547231]
+  thread:         [0]
+  module:         [330712481828]
+  arch:           Null
+  address:        0x0
+  string:         "C:\Users\brevi\dev\Span\out\Debug\tests\zstd.dll"
+  ip_vaddr:       0x0
+}
+close_debug_info: {"C:/Users/brevi/dev/vcpkg/buildtrees/zstd/x64-windows-dbg/lib/zstd.pdb", 0x3c3323aa4774}
+dmn_event:
+{
+  kind:           UnloadModule
+  exception_kind: Null
+  process:        [322122547231]
+  thread:         [0]
+  module:         [322122547210]
+  arch:           Null
+  address:        0x0
+  string:         "C:\Windows\System32\gdi32full.dll"
+  ip_vaddr:       0x0
+}
+dmn_event:
+{
+  kind:           UnloadModule
+  exception_kind: Null
+  process:        [322122547231]
+  thread:         [0]
+  module:         [330712481799]
+  arch:           Null
+  address:        0x0
+  string:         "C:\Windows\System32\WinTypes.dll"
+  ip_vaddr:       0x0
+}
+dmn_event:
+{
+  kind:           UnloadModule
+  exception_kind: Null
+  process:        [322122547231]
+  thread:         [0]
+  module:         [322122547211]
+  arch:           Null
+  address:        0x0
+  string:         "C:\Windows\System32\ole32.dll"
+  ip_vaddr:       0x0
+}
+dmn_event:
+{
+  kind:           UnloadModule
+  exception_kind: Null
+  process:        [322122547231]
+  thread:         [0]
+  module:         [279172874267]
+  arch:           Null
+  address:        0x0
+  string:         "C:\Windows\System32\imm32.dll"
+  ip_vaddr:       0x0
+}
+dmn_event:
+{
+  kind:           UnloadModule
+  exception_kind: Null
+  process:        [322122547231]
+  thread:         [0]
+  module:         [330712481794]
+  arch:           Null
+  address:        0x0
+  string:         "C:\Program Files\Windhawk\Engine\1.6.1\64\windhawk.dll"
+  ip_vaddr:       0x0
+}
+dmn_event:
+{
+  kind:           ExitProcess
+  exception_kind: Null
+  process:        [322122547231]
+  thread:         [0]
+  module:         [0]
+  arch:           Null
+  address:        0x0
+  string:         ""
+  ip_vaddr:       0x0
+}

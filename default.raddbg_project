@@ -1,0 +1,26 @@
+// raddbg 0.9.21 project file
+
+recent_file: path: "../../../dev/Span/compiler/src/compiler.c"
+recent_file: path: "../../../dev/Span/compiler/src/main.c"
+recent_file: path: "../../../dev/Span/parser/src/project.c"
+target:
+{
+  executable: "../../../dev/Span/out/Debug/compiler/span_compiler.exe"
+  working_directory: "../../../dev/Span/out/Debug/compiler"
+  enabled: 1
+}
+breakpoint:
+{
+  source_location: "../../../dev/Span/compiler/src/main.c:39:1"
+  hit_count: 0
+}
+breakpoint:
+{
+  source_location: "../../../dev/Span/compiler/src/compiler.c:954:1"
+  hit_count: 0
+}
+breakpoint:
+{
+  source_location: "../../../dev/Span/compiler/src/compiler.c:934:1"
+  hit_count: 0
+}
